@@ -3,7 +3,7 @@
 
 An Excel report tracking regional sales and profit against monthly targets.
 
-![Dashboard](dashboard.png)
+![Dashboard] (dashboard.png)
 
 ## Features
 - VBA macro that combines 12 monthly CSV files (3,312 rows)
